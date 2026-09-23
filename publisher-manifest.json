@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "6f2b1ce7721e855ee8477705",
+  "owner": "uyfpwu",
+  "repo": "page-a2161801414166bdbee245cd",
+  "title": "极速火箭",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a2161801414166bdbee245cd",
+      "a": "极速火箭",
+      "b": "机场官网线路发布页",
+      "entity": "极速火箭",
+      "brand": "极速火箭",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f00d6dffaac210fd3ef74ea0483c301e283e2f82e6c3a9285a1c4b3d9af74d99",
+      "content": {
+        "primary_entity": "极速火箭",
+        "keyword1": "极速火箭",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，Windows、macOS、Android、iOS 与路由器各有对应方案，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "按设备挑选客户端",
+          "AI_CLOSING_TEXT": "选定适合设备与用量的套餐，按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，连上极速火箭",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，对应不同流量、设备数量与节点权益，方便按需对比选择。客户端覆盖 Windows、macOS、Android、iOS 与路由器，可按设备类型选用。订阅配置时在客户端导入订阅地址即可，遇到适配问题可参考各客户端文档。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。按用量和设备数选择即可。",
+          "AI_FAQ_ANSWER_2": "基础版适合单人轻度使用；旗舰版有 IPLC 专线与原生流媒体解锁，适合影音和游戏；团队版适合多人多设备共享。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台，旗舰版 5 台，团队版 20 台同时在线。设备多就选团队版，设备少基础版足够。",
+          "AI_FAQ_ANSWER_4": "在所选客户端中找到订阅导入入口，填入订阅地址并更新即可。不同客户端位置略有差异，可参照对应客户端文档操作。",
+          "AI_FAQ_ANSWER_5": "套餐按月计费，也提供年付选项，如基础版按年付仅需 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，长期使用年付更划算。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三个套餐的流量和设备数量分别是多少？",
+          "AI_FAQ_QUESTION_2": "基础版和旗舰版主要差别在哪里？",
+          "AI_FAQ_QUESTION_3": "同时在线设备数量怎么选？",
+          "AI_FAQ_QUESTION_4": "订阅配置在客户端里怎么导入？",
+          "AI_FAQ_QUESTION_5": "计费周期有哪些，年付划算吗？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐选择、设备适配到订阅配置，三步理清使用路径。",
+          "AI_FEATURES_TITLE": "选择极速火箭的几点理由",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按流量与设备数挑选。",
+          "AI_FEATURE_TEXT_2": "按 Windows、macOS、Android、iOS 或路由器选择对应客户端，导入订阅即可使用。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版按年付仅需 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "套餐梯度清晰",
+          "AI_FEATURE_TITLE_2": "多端客户端适配",
+          "AI_FEATURE_TITLE_3": "年付更省",
+          "AI_GUIDE_INTRO": "从选套餐到连上极速火箭，三个步骤即可完成。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "极速火箭面向需要稳定海外加速的用户，提供基础版、旗舰版与团队版三档套餐，覆盖不同流量与设备数量，按需求选择合适方案即可。",
+          "AI_HERO_SUBTITLE": "多档套餐，按需选配",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 到 1000GB",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "年付更省，最低 ¥150/年",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版有 IPLC 专线与流媒体解锁，团队版适合多人多设备。可对比流量与设备数后选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按流量需求、在线设备数和是否需要流媒体或专线，对比基础版、旗舰版与团队版。",
+          "AI_STEP_TEXT_2": "确认设备系统，查看对应客户端是否可用，并留意套餐支持的在线设备数量。",
+          "AI_STEP_TEXT_3": "在客户端中按照导入说明配置订阅，完成更新后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看设备适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "极速火箭套餐与客户端"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pian62.cn",
+    "host": "pian62.cn"
+  },
+  "file_hashes": {
+    "index.html": "f85a021b44d4844829ca3dbb53035e21aff60ebbfca71bae483f04cba16049cb",
+    "sitemap.xml": "ec6fa3be94f5105f7da55388b93605faec472351a00c1fa6d998330e2a3f11f2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c6949d57c323d38a673e09822d1eb666307c8159c9680572004859ca54ce4dc8",
+    "robots.txt": "b1827c5afbe3c8dc1aaa9b6d8ec44eeeb98810ec84ad926411d74ca288f7c550",
+    "222d248a90771db85349bd174aed346c.txt": "cb7b534d342a772a3bcbf43ab94b3b4233e0747df41bec09e597a5f830b3b0d4"
+  },
+  "revision": "b447167947807ae7897b501c89ba73723b58ef6b36262f308eba9500f0174dc4"
+}
